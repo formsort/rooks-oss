@@ -12,9 +12,9 @@
     "format:check": "oxfmt --check"
   },
   "devDependencies": {
-    "@sentry/craft": "^3.14.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0"
+    "@sentry/craft": "^3.14.1",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
   },
   "engines": {
     "node": ">=22.14.0"
